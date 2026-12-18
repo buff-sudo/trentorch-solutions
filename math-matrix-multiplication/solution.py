@@ -20,10 +20,6 @@ def matmul_from_scratch(a: np.ndarray, b: np.ndarray) -> np.ndarray:
         raise ValueError
     result = np.empty([np.size(a, 0), np.size(b, 1)])
     for i in range(np.size(a, 0)):
-        print("i")
         for j in range(np.size(b, 1)):
-            print("j")
             result[i, j] = np.sum(a[i, :] * b[:, j])
-            print("?")
-    print(result)
     return result
